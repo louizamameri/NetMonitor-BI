@@ -1,0 +1,19 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+bin/
+obj/
+
+# Fichiers temporaires
+*.tmp
+*.log
+
+# Informations confidentielles
+.env
